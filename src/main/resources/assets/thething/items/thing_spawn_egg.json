@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "thething:item/thing_spawn_egg"
+  }
+}

@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "thething",
+	"version": "${version}",
+	"name": "The Thing",
+	"description": "Something is imitating the people around you. A mod inspired by John Carpenter's The Thing (1982), with assimilation and creatures that grow what they need.",
+	"authors": [
+		"AdeptClaws"
+	],
+	"contributors": [
+		"FakeACat (original From Another World mod)"
+	],
+	"contact": {
+		"sources": "https://github.com/AdeptClaws/FromAnotherWorld-Architectury"
+	},
+	"license": "All-Rights-Reserved",
+	"icon": "assets/thething/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.adeptclaws.thething.TheThing"
+		],
+		"client": [
+			"com.adeptclaws.thething.client.TheThingClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*",
+		"azurelib": ">=4.1.11"
+	}
+}
